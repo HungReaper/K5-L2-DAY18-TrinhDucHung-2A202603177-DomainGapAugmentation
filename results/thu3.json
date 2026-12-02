@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Lật ngang ảnh giúp model gặp xe và người ở cả hai phía đường, kỳ vọng recall tăng.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 66,
+  "labels": "125d3d40a069",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 9,
+        "fp": 7,
+        "ap50": 37.9,
+        "recall": 42.9,
+        "precision": 56.2
+      },
+      "car": {
+        "support": 103,
+        "tp": 62,
+        "fp": 16,
+        "ap50": 64.3,
+        "recall": 60.2,
+        "precision": 79.5
+      },
+      "all": {
+        "support": 124,
+        "tp": 71,
+        "fp": 23,
+        "ap50": 51.1,
+        "recall": 57.3,
+        "precision": 75.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 95.9,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 98.0,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
